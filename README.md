@@ -13,7 +13,7 @@ I'm a passionate student who loves turning ideas into reality through code. I en
 Languages & Frontend
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,dart,flutter" />
 </p>
 
 Backend & Database
