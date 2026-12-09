@@ -12,32 +12,27 @@ I'm a passionate student who loves turning ideas into reality through code. I en
 
 ### Languages & Frontend
 
-<p>
-  <img src="https://DOMAIN/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://DOMAIN/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://DOMAIN/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://DOMAIN/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://DOMAIN/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
-  <img src="https://DOMAIN/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
-</p>
+![HTML5](URL_PREFIX/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](URL_PREFIX/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](URL_PREFIX/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](URL_PREFIX/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Dart](URL_PREFIX/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Flutter](URL_PREFIX/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 
 ### Backend & Database
 
-<p>
-  <img src="https://DOMAIN/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://DOMAIN/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
-  <img src="https://DOMAIN/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://DOMAIN/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-</p>
+![Node.js](URL_PREFIX/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](URL_PREFIX/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](URL_PREFIX/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](URL_PREFIX/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ### Tools & Platforms
 
-<p>
-  <img src="https://DOMAIN/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://DOMAIN/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://DOMAIN/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
-  <img src="https://DOMAIN/badge/VS%20Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" alt="VS Code" />
-</p>
+![Git](URL_PREFIX/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](URL_PREFIX/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](URL_PREFIX/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![VS Code](URL_PREFIX/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
 
 
 📊 GitHub Stats
