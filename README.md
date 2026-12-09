@@ -11,8 +11,6 @@ I'm a passionate student who loves turning ideas into reality through code. I en
 🛠️ Tech Stack & Tools
 
 Languages & Frontend
-![Python](https://shields.io)
-![React](https://shields.io)
 
 <p>
 <img src="https://skillicons.dev/icons?i=html,css,js,react,dart,flutter" />
