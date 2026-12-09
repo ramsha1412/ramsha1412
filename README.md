@@ -10,25 +10,28 @@ I'm a passionate student who loves turning ideas into reality through code. I en
 ⚡ Fun fact: I believe every bug is just another opportunity to learn!
 🛠️ Tech Stack & Tools
 
-Languages & Frontend
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+### Languages & Frontend
 
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
+![JavaScript](https://shields.io)
+![React](https://shields.io)
+![Dart](https://shields.io)
+![Flutter](https://shields.io)
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,dart,flutter" />
-</p>
+### Backend & Database
 
-Backend & Database
+![Node.js](https://shields.io)
+![Express.js](https://shields.io)
+![MongoDB](https://shields.io)
+![MySQL](https://shields.io)
 
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" />
-</p>
+### Tools & Platforms
 
-Tools & Platforms
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,postman,vscode" />
-</p>
+![Git](https://shields.io)
+![GitHub](https://shields.io)
+![Postman](https://shields.io)
+![VS Code](https://shields.io)
 
 📊 GitHub Stats
 
