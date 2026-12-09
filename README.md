@@ -12,26 +12,27 @@ I'm a passionate student who loves turning ideas into reality through code. I en
 
 ### Languages & Frontend
 
-![HTML5](URL_PREFIX/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](URL_PREFIX/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](URL_PREFIX/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](URL_PREFIX/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Dart](URL_PREFIX/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Flutter](URL_PREFIX/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![HTML5](PREFIX/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](PREFIX/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](PREFIX/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](PREFIX/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Dart](PREFIX/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Flutter](PREFIX/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 
 ### Backend & Database
 
-![Node.js](URL_PREFIX/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](URL_PREFIX/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](URL_PREFIX/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](URL_PREFIX/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Node.js](PREFIX/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](PREFIX/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](PREFIX/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](PREFIX/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ### Tools & Platforms
 
-![Git](URL_PREFIX/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](URL_PREFIX/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](URL_PREFIX/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![VS Code](URL_PREFIX/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Git](PREFIX/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](PREFIX/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](PREFIX/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![VS Code](PREFIX/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
 
 
 
