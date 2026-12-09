@@ -12,26 +12,33 @@ I'm a passionate student who loves turning ideas into reality through code. I en
 
 ### Languages & Frontend
 
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![JavaScript](https://shields.io)
-![React](https://shields.io)
-![Dart](https://shields.io)
-![Flutter](https://shields.io)
+<p>
+  <img src="https://DOMAIN/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://DOMAIN/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://DOMAIN/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://DOMAIN/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://DOMAIN/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
+  <img src="https://DOMAIN/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+</p>
 
 ### Backend & Database
 
-![Node.js](https://shields.io)
-![Express.js](https://shields.io)
-![MongoDB](https://shields.io)
-![MySQL](https://shields.io)
+<p>
+  <img src="https://DOMAIN/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://DOMAIN/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
+  <img src="https://DOMAIN/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://DOMAIN/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+</p>
 
 ### Tools & Platforms
 
-![Git](https://shields.io)
-![GitHub](https://shields.io)
-![Postman](https://shields.io)
-![VS Code](https://shields.io)
+<p>
+  <img src="https://DOMAIN/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://DOMAIN/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://DOMAIN/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://DOMAIN/badge/VS%20Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" alt="VS Code" />
+</p>
+
 
 📊 GitHub Stats
 
