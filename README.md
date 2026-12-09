@@ -11,7 +11,8 @@ I'm a passionate student who loves turning ideas into reality through code. I en
 🛠️ Tech Stack & Tools
 
 Languages & Frontend
-https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
 
 <p>
 <img src="https://skillicons.dev/icons?i=html,css,js,react,dart,flutter" />
